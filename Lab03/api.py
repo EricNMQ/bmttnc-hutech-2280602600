@@ -1,10 +1,12 @@
 import rsa
 from flask import Flask, jsonify, request
 
+from cipher.ecc import ECCCipher
 from cipher.rsa import RSACipher
 
 app = Flask(__name__)
 rsa_cipher = RSACipher()
+ecc_cipher = ECCCipher()
 
 
 @app.errorhandler(FileNotFoundError)
@@ -65,6 +67,32 @@ def rsa_verify_signature():
     _, public_key = rsa_cipher.load_keys()
     signature = bytes.fromhex(signature_hex)
     is_verified = rsa_cipher.verify(message, signature, public_key)
+    return jsonify(is_verified=is_verified)
+
+
+@app.get("/api/ecc/generate_keys")
+def ecc_generate_keys():
+    ecc_cipher.generate_keys()
+    return jsonify(message="Keys generated successfully")
+
+
+@app.post("/api/ecc/sign")
+def ecc_sign_message():
+    data = request.json
+    message = data["message"]
+    private_key, _ = ecc_cipher.load_keys()
+    signature = ecc_cipher.sign(message, private_key)
+    return jsonify(signature=signature.hex())
+
+
+@app.post("/api/ecc/verify")
+def ecc_verify_signature():
+    data = request.json
+    message = data["message"]
+    signature_hex = data["signature"]
+    _, public_key = ecc_cipher.load_keys()
+    signature = bytes.fromhex(signature_hex)
+    is_verified = ecc_cipher.verify(message, signature, public_key)
     return jsonify(is_verified=is_verified)
 
 

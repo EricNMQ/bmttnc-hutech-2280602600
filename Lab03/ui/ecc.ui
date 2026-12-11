@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>451</width><height>297</height></rect></property>
+  <property name="windowTitle"><string>ECC Cipher</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="title">
+    <property name="geometry"><rect><x>109</x><y>6</y><width>145</width><height>28</height></rect></property>
+    <property name="text"><string>ECC CIPHER</string></property>
+   <property name="font"><font><pointsize>15</pointsize><bold>true</bold></font></property></widget>
+   <widget class="QPushButton" name="btn_gen_keys">
+    <property name="geometry"><rect><x>260</x><y>10</y><width>90</width><height>24</height></rect></property>
+    <property name="text"><string>Generate Keys</string></property>
+   </widget>
+   <widget class="QLabel" name="label_info">
+    <property name="geometry"><rect><x>15</x><y>50</y><width>78</width><height>22</height></rect></property>
+    <property name="text"><string>Information:</string></property>
+   </widget>
+   <widget class="QPlainTextEdit" name="txt_info">
+    <property name="geometry"><rect><x>96</x><y>50</y><width>330</width><height>70</height></rect></property>
+   </widget>
+   <widget class="QLabel" name="label_sign">
+    <property name="geometry"><rect><x>15</x><y>130</y><width>78</width><height>22</height></rect></property>
+    <property name="text"><string>Signature:</string></property>
+   </widget>
+   <widget class="QPlainTextEdit" name="txt_sign">
+    <property name="geometry"><rect><x>96</x><y>130</y><width>330</width><height>70</height></rect></property>
+   </widget>
+   <widget class="QPushButton" name="btn_sign">
+    <property name="geometry"><rect><x>150</x><y>220</y><width>75</width><height>25</height></rect></property>
+    <property name="text"><string>Sign</string></property>
+   </widget>
+   <widget class="QPushButton" name="btn_verify">
+    <property name="geometry"><rect><x>310</x><y>220</y><width>75</width><height>25</height></rect></property>
+    <property name="text"><string>Verify</string></property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
