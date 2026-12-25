@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>800</width><height>600</height></rect></property>
+  <property name="windowTitle"><string>Image Steganography</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label">
+    <property name="geometry"><rect><x>0</x><y>7</y><width>800</width><height>62</height></rect></property>
+    <property name="font"><font><pointsize>24</pointsize><weight>75</weight><bold>true</bold></font></property>
+    <property name="text"><string>IMAGE STEGANOGRAPHY</string></property><property name="alignment"><set>Qt::AlignCenter</set></property>
+   </widget>
+   <widget class="QLabel" name="label_1">
+    <property name="geometry"><rect><x>45</x><y>90</y><width>100</width><height>34</height></rect></property>
+    <property name="font"><font><pointsize>12</pointsize></font></property>
+    <property name="text"><string>Image</string></property>
+   </widget>
+   <widget class="QLineEdit" name="txt_path">
+    <property name="geometry"><rect><x>155</x><y>90</y><width>445</width><height>34</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="readOnly"><bool>true</bool></property>
+   </widget>
+   <widget class="QPushButton" name="btn_open">
+    <property name="geometry"><rect><x>615</x><y>90</y><width>140</width><height>34</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="text"><string>Open Image</string></property>
+   </widget>
+   <widget class="QLabel" name="lbl_preview">
+    <property name="geometry"><rect><x>155</x><y>140</y><width>445</width><height>180</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="alignment"><set>Qt::AlignCenter</set></property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry"><rect><x>45</x><y>345</y><width>110</width><height>35</height></rect></property>
+    <property name="font"><font><pointsize>12</pointsize></font></property>
+    <property name="text"><string>Message</string></property>
+   </widget>
+   <widget class="QLineEdit" name="txt_message">
+    <property name="geometry"><rect><x>155</x><y>345</y><width>600</width><height>35</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry"><rect><x>45</x><y>405</y><width>100</width><height>35</height></rect></property>
+    <property name="font"><font><pointsize>12</pointsize></font></property>
+    <property name="text"><string>Result</string></property>
+   </widget>
+   <widget class="QPlainTextEdit" name="txt_result">
+    <property name="geometry"><rect><x>155</x><y>405</y><width>600</width><height>80</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="readOnly"><bool>true</bool></property>
+   </widget>
+   <widget class="QPushButton" name="btn_encrypt">
+    <property name="geometry"><rect><x>225</x><y>510</y><width>155</width><height>38</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="text"><string>Encode</string></property>
+   </widget>
+   <widget class="QPushButton" name="btn_decrypt">
+    <property name="geometry"><rect><x>420</x><y>510</y><width>155</width><height>38</height></rect></property>
+    <property name="font"><font><pointsize>10</pointsize></font></property>
+    <property name="text"><string>Decode</string></property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
